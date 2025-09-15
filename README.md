@@ -1,0 +1,2 @@
+# mindasy.github.io
+mindasy
